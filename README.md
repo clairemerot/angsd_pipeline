@@ -13,7 +13,7 @@ IMPORTANT: run all commands from the angsd_pipeline folder
 # overview of the pipeline 
 ![overview_angsd_pipeline](https://github.com/clairemerot/angsd_pipeline/blob/master/Angsd_possibilities.jpg)
 
-## 00_DEPENDANCIES
+## 00_DEPENDENCIES
 install angsd & associated programs
 http://www.popgen.dk/angsd/index.php/ANGSD
 
